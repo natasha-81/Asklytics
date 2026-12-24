@@ -16,10 +16,10 @@ Asklytics is an AI-powered Text-to-SQL application that enables users to interac
 ## 🖥️ Application Screenshots
 
 ### Asklytics Interface
-![Asklytics Homepage](screenshots/asklytics-home.png)
+![Asklytics Homepage](homepage.png)
 
 ### SQL Generation and Query Results
-![Query Results](screenshots/asklytics-results.png)
+![Query Results](query-results.png)
 
 ## 🛠️ Tech Stack
 
